@@ -1,2 +1,3 @@
-# Project1-Afshinkhan
-Exploratory Data Analysis of PlasticList dataset with focus on Stanford food observations
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
